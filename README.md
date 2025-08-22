@@ -1,2 +1,2 @@
 # WeatherApp
-Project pulls from weather Api and displays in a proffesional user friendly way.
+Project pulls data from weather API and displays in a proffesional user friendly manner.
